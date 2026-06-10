@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>HotpotQA 多跳问答系统</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body { font-family: Arial; margin: 40px; }
+input, select { padding: 6px; margin: 5px; }
+button { padding: 6px 12px; }
+.card { border: 1px solid #ccc; padding: 10px; margin-top: 10px; }
+</style>
+</head>
+
+<body>
+<h2>HotpotQA 多跳问答检索系统</h2>
+
+<div>
+    <input id="keyword" placeholder="输入问题关键词">
+    <select id="qtype">
+        <option value="">问题类型</option>
+        <option value="bridge">Bridge</option>
+        <option value="comparison">Comparison</option>
+    </select>
+    <select id="level">
+        <option value="">难度</option>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+    </select>
+    <button onclick="search()">查询</button>
+    <button onclick="cluster()">聚类</button>
+</div>
+
+<h3>查询结果</h3>
+<div id="results"></div>
+
+<h3>简单聚类统计</h3>
+<canvas id="chart" width="400" height="200"></canvas>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
